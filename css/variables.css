@@ -1,0 +1,27 @@
+:root {
+    /* --- 深色主題核心色 --- */
+    --bg-body: #0F172A;       /* 深藍黑背景 */
+    --bg-surface: #1E293B;    /* 區塊背景色 */
+    --bg-glass: rgba(30, 41, 59, 0.7); /* 玻璃擬態背景 */
+    
+    /* --- 霓虹與漸層色 --- */
+    --primary-color: #6366F1; /* 靛藍 */
+    --accent-color: #8B5CF6;  /* 紫色 */
+    --secondary-color: #10B981; /* 綠色 (代表 0% 手續費/成功) */
+    
+    /* 漸層：從靛藍流動到亮紫 */
+    --gradient-primary: linear-gradient(135deg, #6366F1 0%, #A855F7 100%);
+    --gradient-text: linear-gradient(90deg, #818CF8 0%, #C084FC 100%);
+    --gradient-glow: radial-gradient(circle, rgba(99, 102, 241, 0.4) 0%, rgba(0, 0, 0, 0) 70%);
+
+    /* --- 文字顏色 --- */
+    --text-main: #F8FAFC;     /* 極亮灰 */
+    --text-muted: #94A3B8;    /* 柔和灰 */
+    
+    /* --- 尺寸與特效 --- */
+    --container-width: 1100px;
+    --border-radius: 16px;
+    --border-light: 1px solid rgba(255, 255, 255, 0.1); 
+    
+    --font-family: 'Noto Sans TC', sans-serif;
+}

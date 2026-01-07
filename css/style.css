@@ -1,0 +1,459 @@
+/* =========================================
+   1. 全域設定與重置 (Global & Reset)
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-main);
+    line-height: 1.6;
+    background-color: var(--bg-body);
+    /* 科技感網格背景 */
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+/* =========================================
+   2. 通用工具類別 (Utilities)
+   ========================================= */
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+    z-index: 2;
+}
+
+.text-gradient {
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+.section {
+    padding: 100px 0;
+    position: relative;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+/* =========================================
+   3. 按鈕元件 (Buttons)
+   ========================================= */
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary {
+    background: var(--gradient-primary);
+    color: white;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.6);
+}
+
+.btn-outline {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--text-main);
+}
+
+.btn-outline:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.btn-lg {
+    padding: 16px 40px;
+    font-size: 1.1rem;
+}
+
+.btn-block {
+    display: flex;
+    width: 100%;
+}
+
+.mt-auto {
+    margin-top: auto;
+}
+
+/* =========================================
+   4. 導航列 (Navbar)
+   ========================================= */
+.navbar {
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    z-index: 100;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+/* =========================================
+   5. 背景氛圍 (Glow Effects)
+   ========================================= */
+.glow-orb {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: var(--gradient-glow);
+    filter: blur(80px);
+    border-radius: 50%;
+    z-index: 0;
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.orb-1 { top: -200px; left: -100px; }
+.orb-2 { 
+    bottom: 0; 
+    right: -100px; 
+    background: radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+}
+
+/* =========================================
+   6. Hero Section
+   ========================================= */
+.hero {
+    padding: 120px 0 80px;
+    position: relative;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.hero-content .badge {
+    display: inline-flex;
+    align-items: center;
+    background: rgba(16, 185, 129, 0.1); /* 綠色背景強調省錢 */
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    color: #34D399;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    line-height: 1.15;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+    max-width: 500px;
+}
+
+.hero-btns {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.trust-text {
+    font-size: 0.85rem;
+    color: #64748B;
+    margin-top: 24px;
+}
+
+/* Hero Mockup */
+.hero-image-wrapper {
+    position: relative;
+    z-index: 1;
+    perspective: 1000px;
+}
+
+.dashboard-mockup {
+    background: var(--bg-surface);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    position: relative;
+    animation: float 6s ease-in-out infinite;
+    transform: rotateY(-5deg) rotateX(2deg);
+}
+
+@keyframes float {
+    0% { transform: translateY(0px) rotateY(-5deg); }
+    50% { transform: translateY(-20px) rotateY(-5deg); }
+    100% { transform: translateY(0px) rotateY(-5deg); }
+}
+
+.ui-header { display: flex; gap: 8px; margin-bottom: 20px; }
+.ui-dot { width: 12px; height: 12px; border-radius: 50%; }
+.ui-dot.red { background: #EF4444; }
+.ui-dot.yellow { background: #F59E0B; }
+.ui-dot.green { background: #10B981; }
+
+.ui-grid { display: grid; grid-template-columns: 80px 1fr; gap: 20px; }
+.ui-sidebar { height: 240px; background: rgba(255,255,255,0.03); border-radius: 8px; }
+.ui-main { display: flex; flex-direction: column; gap: 12px; }
+.ui-bar { height: 40px; background: rgba(255,255,255,0.05); border-radius: 8px; width: 100%; }
+.ui-bar.highlight { background: linear-gradient(90deg, rgba(99, 102, 241, 0.2), transparent); border: 1px solid rgba(99,102,241,0.3); }
+
+/* =========================================
+   7. Features
+   ========================================= */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.feature-card {
+    padding: 40px 30px;
+    background: var(--bg-glass);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--border-radius);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(139, 92, 246, 0.5);
+    box-shadow: 0 10px 40px -10px rgba(139, 92, 246, 0.2);
+}
+
+.feature-card .icon {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    background: rgba(255,255,255,0.05);
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.feature-card h3 { color: white; margin-bottom: 12px; font-size: 1.3rem; }
+.feature-card p { color: var(--text-muted); font-size: 0.95rem; }
+
+/* =========================================
+   8. Pricing Section (核心)
+   ========================================= */
+.pricing-section { padding-bottom: 120px; }
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+    margin-top: 40px;
+}
+
+/* Card Style */
+.pricing-card {
+    background: rgba(30, 41, 59, 0.6);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    padding: 40px 32px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+    position: relative;
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.card-header h3 { font-size: 1.4rem; color: white; margin-bottom: 8px; font-weight: 700; }
+.card-header .desc { font-size: 0.95rem; color: var(--text-muted); min-height: 48px; line-height: 1.5; }
+
+/* Price Box */
+.price-box { margin: 24px 0; }
+.price { font-size: 3.2rem; font-weight: 800; color: white; line-height: 1; letter-spacing: -1px; }
+.price .period { font-size: 1rem; color: var(--text-muted); font-weight: 400; margin-left: 4px; }
+
+/* 0% 手續費強調樣式 */
+.sub-text { margin-top: 10px; font-size: 0.9rem; }
+.sub-text.text-green {
+    color: #34D399; /* 亮綠色 */
+    font-weight: 700;
+    font-size: 1rem;
+    display: inline-block;
+    background: rgba(16, 185, 129, 0.15);
+    padding: 6px 14px;
+    border-radius: 50px;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+    margin-bottom: 24px;
+}
+
+.features-list { margin-bottom: 32px; flex-grow: 1; }
+.features-list li { margin-bottom: 16px; color: #E2E8F0; font-size: 0.95rem; display: flex; align-items: center; gap: 12px; }
+.features-list .check { color: var(--secondary-color); font-size: 1.1rem; }
+.features-list .highlight { color: white; font-weight: 500; }
+
+/* Popular Card */
+.pricing-card.popular {
+    background: linear-gradient(145deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 1));
+    border: 1px solid rgba(139, 92, 246, 0.5);
+    box-shadow: 0 0 40px rgba(139, 92, 246, 0.15);
+    z-index: 5;
+    transform: scale(1.05);
+}
+.pricing-card.popular:hover { transform: scale(1.08); box-shadow: 0 0 60px rgba(139, 92, 246, 0.25); }
+.popular-badge {
+    position: absolute; top: 0; left: 0; right: 0;
+    background: var(--gradient-primary);
+    color: white; text-align: center; padding: 8px;
+    font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;
+}
+.pricing-card.popular .card-header { margin-top: 15px; }
+.save-note { text-align: center; font-size: 0.85rem; color: #A78BFA; margin-top: 15px; font-weight: 500; }
+
+/* Elite Card */
+.pricing-card.elite { border-top: 4px solid #F59E0B; }
+
+/* Comparison Hint */
+.comparison-hint {
+    text-align: center;
+    margin-top: 60px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 24px;
+    border-radius: 16px;
+    display: inline-block;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.comparison-hint p { color: #CBD5E1; font-size: 1rem; line-height: 1.8; }
+
+/* =========================================
+   9. Footer & Responsive
+   ========================================= */
+footer { border-top: 1px solid rgba(255,255,255,0.05); padding: 80px 0 30px; background: #0B0F19; }
+.footer-content { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 50px; margin-bottom: 50px; }
+.footer-col h4 { color: white; margin-bottom: 25px; font-size: 1.1rem; }
+.footer-col ul li a { color: var(--text-muted); }
+.footer-col ul li a:hover { color: var(--primary-color); }
+.copyright { border-top: 1px solid rgba(255,255,255,0.05); padding-top: 20px; text-align: center; color: #475569; }
+
+@media (max-width: 900px) {
+    .pricing-grid { grid-template-columns: 1fr; max-width: 500px; margin: 40px auto; }
+    .pricing-card.popular { transform: scale(1); order: -1; margin-bottom: 10px; }
+    .comparison-hint { width: 100%; text-align: left; }
+}
+
+@media (max-width: 768px) {
+    .nav-links, .nav-buttons { display: none; }
+    .hero-container { grid-template-columns: 1fr; text-align: center; }
+    .hero-content h1 { font-size: 2.5rem; }
+    .hero-btns { justify-content: center; }
+    .glow-orb { width: 300px; height: 300px; opacity: 0.3; }
+    .feature-grid, .footer-content { grid-template-columns: 1fr; }
+}

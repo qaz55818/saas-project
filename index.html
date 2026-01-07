@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookEz 預約通 | 0% 抽成的專業預約系統</title>
+    
+    <!-- 引入字體 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- 樣式檔案 -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- 背景氛圍光球 -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- 導航列 -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="text-gradient">BookEz</span> 預約通
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">功能特色</a></li>
+                <li><a href="#pricing">價格方案</a></li>
+                <li><a href="#showcase">產業案例</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="#" class="btn btn-outline">登入後台</a>
+                <a href="#pricing" class="btn btn-primary">免費試用 14 天</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge">🚀 台灣唯一全方案 0% 抽成</div>
+                <h1>讓利潤回到你口袋<br>預約管理 <span class="text-gradient">零抽成時代</span></h1>
+                <p>拒絕被平台剝削。每月固定訂閱費，無論您接 100 筆還是 10,000 筆訂單，我們絕不從您的營收抽取任何手續費。</p>
+                <div class="hero-btns">
+                    <a href="#pricing" class="btn btn-primary btn-lg">查看優惠方案</a>
+                    <a href="#" class="btn btn-outline btn-lg" style="margin-left: 15px;">觀看功能展示</a>
+                </div>
+                <p class="trust-text">✨ 14 天免費試用 · 隨時可取消 · 支援電子發票</p>
+            </div>
+            
+            <!-- Dashboard Mockup -->
+            <div class="hero-image-wrapper">
+                <div class="dashboard-mockup">
+                    <div class="ui-header">
+                        <div class="ui-dot red"></div>
+                        <div class="ui-dot yellow"></div>
+                        <div class="ui-dot green"></div>
+                    </div>
+                    <div class="ui-grid">
+                        <div class="ui-sidebar"></div>
+                        <div class="ui-main">
+                            <div class="ui-bar highlight" style="width: 60%"></div>
+                            <div class="ui-bar" style="width: 90%"></div>
+                            <div class="ui-bar" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <!-- 浮動通知：強調省下的錢 -->
+                    <div style="position: absolute; bottom: -20px; right: -20px; background: #222; padding: 15px; border-radius: 12px; border: 1px solid #333; box-shadow: 0 10px 20px rgba(0,0,0,0.5); display: flex; align-items: center; gap: 12px;">
+                        <div style="background: var(--gradient-primary); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">$</div>
+                        <div>
+                            <div style="font-size: 0.8rem; color: #aaa;">本月節省手續費</div>
+                            <div style="font-size: 1rem; color: white; font-weight:700;">NT$3,850</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 功能特色區塊 -->
+    <section id="features" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>專注於 <span class="text-gradient">商業增長</span></h2>
+                <p>我們提供最強大的工具，但不瓜分您的成功。</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">💰</div>
+                    <h3>終身免手續費</h3>
+                    <p>別家平台每筆收$5~$15 手續費，我們堅持 $0。您的每一分營收，都實實在在屬於您。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💬</div>
+                    <h3>LINE 自動化</h3>
+                    <p>預約、改期、取消、行前提醒，通通在 LINE 上自動完成，釋放 90% 的客服人力。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔒</div>
+                    <h3>預收訂金保障</h3>
+                    <p>串接個人或企業金流。預約時收取訂金，直接匯入您的帳戶，杜絕惡意放鳥。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 價格方案區塊 (核心修改) -->
+    <section id="pricing" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="text-gradient">單一費率，透明單純</h2>
+                <p>沒有隱藏費用，沒有成交抽成。選擇最適合您的階段性方案。</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- 方案 1：入門 (499) -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Solo 輕量版</h3>
+                        <p class="desc">適合 SOHO 族、個人工作室、講師。</p>
+                    </div>
+                    <div class="price-box">
+                        <div class="price">NT$ 499<span class="period">/月</span></div>
+                        <div class="sub-text text-green">✨ 0% 成交手續費</div>
+                    </div>
+                    <div class="divider"></div>
+                    <ul class="features-list">
+                        <li>
+                            <span class="check">💎</span> 
+                            <span class="highlight">每月 100 筆預約</span>
+                        </li>
+                        <li>✅ 專屬預約網頁 (無廣告)</li>
+                        <li>✅ 自動 Email 通知</li>
+                        <li>✅ 顧客資料管理 (CRM)</li>
+                        <li>✅ 支援顧客免登入預約</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block mt-auto">開始 14 天免費試用</a>
+                </div>
+
+                <!-- 方案 2：主力 (999) - 熱門 -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">
+                        <span class="icon">🔥</span> 店家熱門首選
+                    </div>
+                    <div class="card-header">
+                        <h3>Growth 成長版</h3>
+                        <p class="desc">適合美甲美睫、髮廊、診所等實體店家。</p>
+                    </div>
+                    <div class="price-box">
+                        <div class="price">NT$ 999<span class="period">/月</span></div>
+                        <div class="sub-text text-green">✨ 0% 成交手續費</div>
+                    </div>
+                    <div class="divider"></div>
+                    <ul class="features-list">
+                        <li>
+                            <span class="check">🚀</span>
+                            <strong>無限筆預約數 (不限流)</strong>
+                        </li>
+                        <li>✅ <strong>LINE 官方帳號深度整合</strong></li>
+                        <li>✅ LINE 自動推播提醒 (防忘記)</li>
+                        <li>✅ 支援預收訂金 (防放鳥)</li>
+                        <li>✅ 包含 5 組員工帳號</li>
+                        <li>✅ 營收數據分析報表</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block mt-auto">立即免費試用</a>
+                    <p class="save-note">相較競品，每月平均省下 NT$ 2,000+</p>
+                </div>
+
+                <!-- 方案 3：旗艦 (2499) -->
+                <div class="pricing-card elite">
+                    <div class="card-header">
+                        <h3>Business 企業版</h3>
+                        <p class="desc">針對多分店、高流量品牌的定制解決方案。</p>
+                    </div>
+                    <div class="price-box">
+                        <div class="price">NT$2,499<span class="period">/月</span></div>
+                        <div class="sub-text text-green">✨ 0% 成交手續費</div>
+                    </div>
+                    <div class="divider"></div>
+                    <ul class="features-list">
+                        <li>✅ <strong>多分店中央管理系統</strong></li>
+                        <li>✅ 無限員工帳號</li>
+                        <li>✅ 專屬 API 串接支援</li>
+                        <li>✅ 移除品牌 LOGO (White Label)</li>
+                        <li>✅ 優先客服與專屬顧問</li>
+                        <li>✅ 企業級資安防護</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block mt-auto">聯繫企業顧問</a>
+                </div>
+            </div>
+            
+            <!-- 比較表暗示 -->
+            <div class="comparison-hint">
+                <p>💡 <strong>為什麼這最划算？</strong> 若您每月有 300 筆訂單：<br>
+                ❌ 他牌平台：月費$499 + (手續費 $10 x 300筆) = <strong>成本高達 $3,499</strong><br>
+                ✅ <span class="text-gradient">BookEz 方案：固定月費 $999，成本永遠是 $999</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h4 class="text-gradient" style="display:inline-block; font-size: 1.5rem;">BookEz</h4>
+                <p style="margin-top: 20px; line-height: 1.8;">
+                    台灣第一家「零抽成」SaaS 預約系統。<br>
+                    致力於保障商家利潤，讓好的服務被更多人看見。
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>產品功能</h4>
+                <ul>
+                    <li><a href="#">LINE 預約模組</a></li>
+                    <li><a href="#">金流串接設定</a></li>
+                    <li><a href="#">CRM 會員管理</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>關於我們</h4>
+                <ul>
+                    <li><a href="#">價格方案</a></li>
+                    <li><a href="#">服務條款</a></li>
+                    <li><a href="#">隱私權政策</a></li>
+                    <li><a href="#">聯絡客服</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright">
+            &copy; 2024 BookEz Inc. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
